@@ -1,0 +1,18 @@
+{
+  "name": "mma",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MERN handbag assignment project",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run start --prefix mobile\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:mobile": "npm run start --prefix mobile",
+    "android": "npm run android --prefix mobile",
+    "ios": "npm run ios --prefix mobile",
+    "web": "npm run web --prefix mobile",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
